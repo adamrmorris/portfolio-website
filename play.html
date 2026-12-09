@@ -97,6 +97,67 @@
           <div class="teaser__media teaser__media--black" data-video-teaser>
             <video
               class="teaser__img"
+              poster="assets/figma/library.jpg"
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              data-video
+            >
+              <source src="assets/video/library.mp4" type="video/mp4" />
+            </video>
+            <button class="teaser__btn" type="button" aria-label="Play video" data-video-toggle>
+              <svg viewBox="0 0 36 36" aria-hidden="true">
+                <circle class="teaser__btn__bg" cx="18" cy="18" r="18" />
+                <circle class="teaser__btn__ring" cx="18" cy="18" r="17.5" fill="none" />
+                <path
+                  class="teaser__btn__glyph"
+                  data-glyph
+                  transform="translate(13.091 11.365) scale(0.8474)"
+                  d="M0 14.1152V1.54688C0 1.02539 0.134766 0.638672 0.404297 0.386719C0.673828 0.128906 0.993164 0 1.3623 0C1.69043 0 2.01562 0.09375 2.33789 0.28125L12.832 6.39844C13.2188 6.62695 13.5 6.84668 13.6758 7.05762C13.8574 7.26855 13.9482 7.52637 13.9482 7.83105C13.9482 8.12988 13.8574 8.3877 13.6758 8.60449C13.5 8.81543 13.2188 9.03223 12.832 9.25488L2.33789 15.3809C2.01562 15.5684 1.69043 15.6621 1.3623 15.6621C0.993164 15.6621 0.673828 15.5332 0.404297 15.2754C0.134766 15.0176 0 14.6309 0 14.1152Z"
+                />
+              </svg>
+            </button>
+          </div>
+          <div class="teaser__body">
+            <img
+              class="teaser__appicon"
+              src="assets/figma/Libraryicon.png"
+              alt="Library icon"
+              width="88"
+              height="88"
+              loading="lazy"
+            />
+            <div class="teaser__intro">
+              <hgroup class="teaser-heading">
+                <h3 class="teaser-heading__title">Library</h3>
+                <p class="teaser-heading__sub">A simple, visual way to track my reads</p>
+              </hgroup>
+            </div>
+            <p class="teaser__desc">
+              Each book varies based on page count, with a colour pulled from its print cover. This was
+              also an excuse to play with the beautiful typefaces from Velvetyne foundry.
+            </p>
+            <a class="teaser__cta" href="/library" aria-label="View the Library"
+              >VIEW LIBRARY<svg
+                class="teaser__cta-icon"
+                width="9"
+                height="9"
+                viewBox="0 0 9 9"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              ><path d="M6.95115 6.538L6.93715 1.176H1.60315L2.77915 0H8.12715V5.362L6.95115 6.538ZM0 7.28438L7.09115 0.168L7.95915 1.036L0.868 8.16638L0 7.28438Z" fill="currentColor"/></svg></a
+            >
+          </div>
+        </article>
+
+        <div class="rule rule--thin" aria-hidden="true"></div>
+
+        <article class="teaser teaser--single">
+          <div class="teaser__media teaser__media--black" data-video-teaser>
+            <video
+              class="teaser__img"
               poster="assets/figma/bigshop.jpg"
               muted
               loop
